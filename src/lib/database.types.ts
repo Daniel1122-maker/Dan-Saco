@@ -269,10 +269,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      bootstrap_first_boss: {
-        Args: Record<PropertyKey, never>
-        Returns: boolean
-      }
+      bootstrap_first_boss: { Args: { p_setup_code: string }; Returns: boolean }
       boss_setup_available: {
         Args: Record<PropertyKey, never>
         Returns: boolean
