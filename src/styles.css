@@ -101,3 +101,61 @@
 }
 
 .mobile-tabbar .mobile-logout{border-left:1px solid #334252;margin-left:3px;padding-left:5px;color:#d9b878}.mobile-tabbar .mobile-logout:active{color:#f4d99a}
+
+/* DAN SACO signature black, crimson and gold mobile workspace */
+:root{--gold:#f4c43f;--gold2:#ffe08a;--panel:#151114;--line:#38242a}
+body,.app-shell{background:#080607}
+.app-shell{background:radial-gradient(ellipse at 0% 15%,#5b0715 0,transparent 34%),radial-gradient(ellipse at 100% 90%,#4a0613 0,transparent 30%),#080607}
+.sidebar{background:linear-gradient(180deg,#160b0e,#090708);border-color:#3b171f}
+.brand-mark{background:linear-gradient(145deg,#f4c43f,#a70d22);color:#12090a}
+.topbar{background:#090708ed;border-color:#3c171f}
+.nav-item.active{background:linear-gradient(100deg,#b20e2b35,#f4c43f12);border-color:#8c2332;color:#ffdc78;box-shadow:inset 3px 0 #f4c43f}
+.panel,.stat-card{background:linear-gradient(145deg,#191316,#0d0a0c);border:1px solid #39272b;box-shadow:0 14px 36px #0006}
+.panel{border-radius:19px}.stat-card{border-radius:18px;position:relative;overflow:hidden}
+.primary-btn{background:linear-gradient(105deg,#ffe071,#e7a91e);color:#170d08;border:1px solid #ffe18a;box-shadow:0 9px 25px #e5a91e20}
+.period-pill{border:1px solid #49343a;background:#120d10;color:#f0e8e8;border-radius:30px}
+.stat-icon{background:#8d1027!important;color:#ffe071!important;border-radius:50%}
+.stat-card:nth-child(2) .stat-icon,.stat-card:nth-child(3) .stat-icon{background:#5a4210!important;color:#ffcf43!important}
+.stat-card:nth-child(4) .stat-icon{background:#8d1027!important;color:#ffe071!important}
+.stat-value,.panel-head h3,.chart-total{color:#fff}
+.chart-total span{color:#39d98a}
+.shop-card,.product-card{background:linear-gradient(145deg,#191316,#0e0a0c);border-color:#39272b}
+.modal-card{background:#160e11;border-color:#4b2931}
+.mobile-tabbar{background:#100b0ded;border-color:#493037;box-shadow:0 12px 40px #000b}
+.mobile-tabbar button.selected{color:#ffd65d}
+.mobile-tabbar .mobile-logout{color:#f4c43f;border-color:#59313a}
+.app-mobile-brand{display:none}
+@media(max-width:700px){
+ body{background:#080607}
+ .app-shell{background:radial-gradient(ellipse at 0% 10%,#560817 0,transparent 37%),radial-gradient(ellipse at 100% 95%,#450711 0,transparent 34%),#080607}
+ .topbar{height:78px;padding:0 16px;background:#090708ed;border-bottom:1px solid #34151d}
+ .top-left{gap:15px}.top-left>.desktop-page-title{display:none}
+ .app-mobile-brand{display:flex;align-items:center;gap:11px}
+ .app-mobile-brand .brand-mark{width:42px;height:42px;border-radius:11px;font-size:24px;font-weight:900}
+ .app-mobile-brand>div:last-child{display:flex;flex-direction:column;gap:5px}
+ .app-mobile-brand b{font:900 16px Manrope,sans-serif;letter-spacing:.2px;color:#fff}
+ .app-mobile-brand b span{color:#f4c43f}
+ .app-mobile-brand small{font:700 8px Manrope,sans-serif;letter-spacing:1.5px;color:#a99da0}
+ .hamburger{width:39px;height:39px;background:#110b0d;border-color:#50313a;color:#f5e9e9;border-radius:11px}
+ .top-actions .top-avatar{background:linear-gradient(145deg,#ffe071,#d99a17);color:#241207}
+ .icon-btn{background:#110b0d;border-color:#493039;color:#f6d56a}
+ .content{padding:25px 14px 28px}
+ .welcome-row h2{font-size:24px;line-height:1.18;color:#fff}
+ .welcome-row p{font-size:12px;color:#b9aeb1}
+ .eyebrow{color:#f0d38a}
+ .stat-grid{gap:11px}.stat-card{min-height:124px;padding:15px 13px}
+ .stat-card:after{content:"";position:absolute;right:-28px;bottom:-38px;width:105px;height:90px;border-radius:48% 0 0 0;background:linear-gradient(135deg,transparent,#a309291f 60%,#d20d332c);pointer-events:none}
+ .stat-label{color:#c8bdc0;font-size:10px}.stat-value{font-size:20px}
+ .panel{background:linear-gradient(145deg,#151013,#0d090b);border-color:#3a272d}
+ .panel-head h3{font-size:19px}
+ .mobile-tabbar{left:10px;right:10px;bottom:calc(9px + env(safe-area-inset-bottom));grid-template-columns:repeat(5,minmax(0,1fr));padding:8px 4px 7px;border-radius:20px;background:#100b0df2;border-color:#4b3339}
+ .mobile-tabbar button{font-size:9px;color:#c1b8bb;position:relative}
+ .mobile-tabbar button.selected{color:#ffd65d}
+ .mobile-tabbar button.selected:after{content:"";position:absolute;bottom:2px;width:32px;height:2px;background:#f4c43f;border-radius:3px}
+ .mobile-tabbar .mobile-logout{color:#f4c43f}
+ .performance-hero{background:radial-gradient(circle at 85% 40%,#f4c43f20,transparent 34%),linear-gradient(115deg,#281016,#120b0e 70%);border-color:#8a4d2b}
+ .leader-first{background:linear-gradient(100deg,#f4c43f13,#8c102610);border-color:#8b5a2a}
+ .leader-main small{color:#b7a8ad}.leader-value{color:#ffdc78}
+ .quick-actions button{background:#160f12;border-color:#473139;color:#eee}
+ .shop-history-btn{background:#8d102715;border-color:#9b3445;color:#ffd66a}
+}
