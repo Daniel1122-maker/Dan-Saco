@@ -384,3 +384,10 @@ html,body,#root{min-height:100%;background:var(--ink-0)}body{color:var(--text-pr
 
 .mobile-map-link{display:inline-flex;align-items:center;min-height:40px;margin-top:10px;color:var(--brand-gold-light)}
 .settings-signout{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:46px;margin-top:12px;border:0;border-radius:12px;background:rgba(181,9,39,.14);color:#ef8797;font-size:12px;font-weight:650}
+
+.owner-team-strip{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:-5px 0 24px;padding:14px 0;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+.owner-team-strip>div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.owner-team-kicker{font-size:9px;letter-spacing:1.5px;color:var(--brand-gold-light);font-weight:700}
+.owner-team-strip b{font-size:14px}.owner-team-strip small{font-size:11px;color:var(--text-secondary)}
+.owner-team-strip .link-btn{white-space:nowrap;min-height:42px}
+@media(max-width:700px){.owner-team-strip{margin:-3px 0 20px;padding:13px 0}.owner-team-strip b{font-size:13px}.owner-team-strip small{max-width:210px;line-height:1.4}}
