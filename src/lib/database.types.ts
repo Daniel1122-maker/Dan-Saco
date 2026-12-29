@@ -284,6 +284,10 @@ export type Database = {
         }
         Returns: Json
       }
+      set_salesperson_active: {
+        Args: { p_active: boolean; p_user_id: string }
+        Returns: boolean
+      }
     }
     Enums: {
       [_ in never]: never
