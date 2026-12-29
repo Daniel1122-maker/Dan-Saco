@@ -1,0 +1,5 @@
+import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
+type Point={day:string;amount:number}
+export default function DashboardChart({data,cash}:{data:Point[];cash:(value:number)=>string}){
+ return <div className="chart-wrap"><ResponsiveContainer width="100%" height="100%"><AreaChart data={data}><defs><linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#d7b46a" stopOpacity={.3}/><stop offset="95%" stopColor="#d7b46a" stopOpacity={0}/></linearGradient></defs><CartesianGrid stroke="#27313e" strokeDasharray="3 5" vertical={false}/><XAxis dataKey="day" axisLine={false} tickLine={false} tick={{fill:'#778292',fontSize:11}}/><YAxis axisLine={false} tickLine={false} tick={{fill:'#778292',fontSize:10}}/><Tooltip contentStyle={{background:'#151e29',border:'1px solid #303b49',borderRadius:12}} formatter={(v:any)=>[cash(Number(v)),'Sales']}/><Area type="monotone" dataKey="amount" stroke="#d7b46a" strokeWidth={2.5} fill="url(#goldFill)"/></AreaChart></ResponsiveContainer></div>
+}
