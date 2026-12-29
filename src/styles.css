@@ -381,3 +381,6 @@ html,body,#root{min-height:100%;background:var(--ink-0)}body{color:var(--text-pr
  .modal-card{background:var(--ink-2);border:0;box-shadow:0 -12px 44px rgba(0,0,0,.4)}
  .icon-btn,.top-avatar-button{min-width:44px;min-height:44px}
 }
+
+.mobile-map-link{display:inline-flex;align-items:center;min-height:40px;margin-top:10px;color:var(--brand-gold-light)}
+.settings-signout{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:46px;margin-top:12px;border:0;border-radius:12px;background:rgba(181,9,39,.14);color:#ef8797;font-size:12px;font-weight:650}
