@@ -1,0 +1,6 @@
+import { MapContainer, Marker, Popup, TileLayer } from 'react-leaflet'
+type ShopPoint={id:string;name:string;address:string;state:string;lga:string;phone:string;latitude:number|null;longitude:number|null}
+type StaffPoint={user_id:string;latitude:number;longitude:number;updated_at:string;profiles?:{full_name:string;email:string}}
+export default function FieldMapCanvas({center,shops,staff}:{center:[number,number];shops:ShopPoint[];staff:StaffPoint[]}){
+ return <div className="real-map"><MapContainer center={center} zoom={shops.length||staff.length?11:6} scrollWheelZoom><TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"/>{shops.map(s=><Marker key={s.id} position={[Number(s.latitude),Number(s.longitude)]}><Popup><b>{s.name}</b><br/>{s.address}<br/>{[s.lga,s.state].filter(Boolean).join(', ')}<br/>{s.phone}</Popup></Marker>)}{staff.map(l=><Marker key={l.user_id} position={[l.latitude,l.longitude]}><Popup><b>{l.profiles?.full_name||l.profiles?.email||'Salesperson'}</b><br/>Coordinates: {l.latitude.toFixed(5)}, {l.longitude.toFixed(5)}<br/>Last location: {new Date(l.updated_at).toLocaleString()}</Popup></Marker>)}</MapContainer></div>
+}
