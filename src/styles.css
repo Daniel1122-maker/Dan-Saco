@@ -441,3 +441,16 @@ html,body,#root{min-height:100%;background:var(--ink-0)}body{color:var(--text-pr
   .sidebar-bottom{flex-shrink:0}
   .side-brand,.workspace-switch,nav{flex-shrink:0}
 }
+
+
+/* Selected LGA pin and manager dashboard interaction */
+.selected-place-marker{background:transparent;border:0}
+.selected-place-marker span{display:block;width:18px;height:18px;border:3px solid #fff;border-radius:50% 50% 50% 0;background:#dc1838;box-shadow:0 2px 12px rgba(0,0,0,.55);transform:rotate(-45deg)}
+.team-row[role="button"],.leader-row[role="button"]{cursor:pointer}
+.team-row[role="button"]:focus-visible,.leader-row[role="button"]:focus-visible{outline:2px solid #f5c83d;outline-offset:3px}
+.team-view-hint{display:block;color:#f5c83d!important;margin-top:4px}
+.notification-sale{width:100%;text-align:left;cursor:pointer;color:inherit;font:inherit;display:flex;align-items:center;gap:12px}
+.notification-sale>div:nth-child(2){flex:1;min-width:0}
+.notification-sale>svg{flex:none;color:#f5c83d}
+.transaction-salesperson{display:block;color:#f5c83d;font-size:11px;font-weight:650;margin:4px 0}
+@media(max-width:700px){.transaction-salesperson{font-size:10px;margin:3px 0}}
