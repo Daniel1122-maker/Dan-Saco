@@ -391,3 +391,36 @@ html,body,#root{min-height:100%;background:var(--ink-0)}body{color:var(--text-pr
 .owner-team-strip b{font-size:14px}.owner-team-strip small{font-size:11px;color:var(--text-secondary)}
 .owner-team-strip .link-btn{white-space:nowrap;min-height:42px}
 @media(max-width:700px){.owner-team-strip{margin:-3px 0 20px;padding:13px 0}.owner-team-strip b{font-size:13px}.owner-team-strip small{max-width:210px;line-height:1.4}}
+
+
+/* Restore the mobile sidebar trigger and drawer on small screens */
+@media(max-width:700px){
+  .top-left{gap:10px!important}
+  .hamburger{
+    display:grid!important;
+    flex:none;
+    place-items:center;
+    width:42px;
+    height:42px;
+    border:1px solid #51313a;
+    border-radius:12px;
+    background:#100b0d;
+    color:#ffdf78;
+    cursor:pointer;
+    z-index:16;
+  }
+  .sidebar{
+    display:flex!important;
+    z-index:50!important;
+    transform:translateX(-100%);
+    transition:transform .25s ease;
+  }
+  .sidebar.open{transform:translateX(0)}
+  .mobile-scrim{
+    display:block!important;
+    position:fixed;
+    inset:0;
+    z-index:40;
+    background:rgba(0,0,0,.62);
+  }
+}
