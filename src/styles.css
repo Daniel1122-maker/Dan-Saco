@@ -424,3 +424,20 @@ html,body,#root{min-height:100%;background:var(--ink-0)}body{color:var(--text-pr
     background:rgba(0,0,0,.62);
   }
 }
+
+
+/* Allow the complete mobile sidebar, including lower navigation, to scroll */
+@media(max-width:700px){
+  .sidebar{
+    height:100dvh;
+    max-height:100dvh;
+    overflow-y:auto!important;
+    overflow-x:hidden;
+    overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:thin;
+    padding-bottom:calc(18px + env(safe-area-inset-bottom));
+  }
+  .sidebar-bottom{flex-shrink:0}
+  .side-brand,.workspace-switch,nav{flex-shrink:0}
+}
