@@ -369,12 +369,16 @@ html,body,#root{min-height:100%;background:var(--ink-0)}body{color:var(--text-pr
  .table-scroll{overflow:visible}
  .table-scroll table,.table-scroll tbody{display:block;width:100%;white-space:normal}
  .table-scroll thead{display:none}
- .table-scroll tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;padding:12px 0;border-bottom:1px solid var(--hairline)}
+ .table-scroll tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:15px 0;border-bottom:1px solid var(--hairline)}
  .table-scroll td{display:block;padding:0;border:0;min-width:0;font-size:11px;white-space:normal}
- .table-scroll td:nth-child(1){grid-column:1;grid-row:1;color:var(--brand-gold-light);font-weight:650}
- .table-scroll td:nth-child(2){grid-column:1;grid-row:2}
+ .table-scroll td:nth-child(1){grid-column:1;grid-row:1;color:var(--brand-gold-light);font-weight:700;letter-spacing:.35px}
+ .table-scroll td:nth-child(1) .transaction-date{font-weight:450;letter-spacing:0;color:var(--text-tertiary);font-size:10px;margin-top:4px}
+ .table-scroll td:nth-child(2){grid-column:1;grid-row:2;margin-top:9px}
+ .table-scroll td:nth-child(2)>b{display:block;font-size:13px;color:var(--text-primary);line-height:1.35}
+ .table-scroll td:nth-child(2) .transaction-salesperson{margin:4px 0 0;font-size:10px}
+ .table-scroll td:nth-child(2) .sale-item-summary{display:block;margin-top:5px;font-size:10px;line-height:1.45;color:var(--text-secondary)}
  .table-scroll td:nth-child(3),.table-scroll td:nth-child(4),.table-scroll td:nth-child(5),.table-scroll td:nth-child(7){display:none}
- .table-scroll td:nth-child(6){grid-column:2;grid-row:1/3;align-self:center;text-align:right;font-size:13px}
+ .table-scroll td:nth-child(6){grid-column:2;grid-row:1/3;align-self:center;text-align:right;font-size:14px;font-weight:750;white-space:nowrap;padding-left:8px}
  .sale-item-summary{font-size:10px}
  .auth-form input,.modal-form input,.modal-form select{background:var(--ink-2);border:0;border-bottom:1px solid rgba(255,255,255,.12);border-radius:10px 10px 2px 2px;height:50px}
  .auth-form input:focus,.modal-form input:focus,.modal-form select:focus{border-bottom:2px solid var(--brand-gold);box-shadow:none}
@@ -471,3 +475,8 @@ html,body,#root{min-height:100%;background:var(--ink-0)}body{color:var(--text-pr
 .hero-visibility-btn:focus-visible{outline:2px solid var(--brand-gold);outline-offset:3px}
 .hero-card-hidden{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:4px 0 18px;padding:12px 14px;border:1px solid rgba(245,200,61,.16);border-radius:15px;background:rgba(245,200,61,.045);color:var(--text-secondary);font-size:12px}
 @media(max-width:700px){.transaction-date{font-size:9px;margin-top:4px}.hero-visibility-btn{min-height:36px}.hero-card-hidden{margin:2px 0 16px}}
+
+
+/* Use the familiar menu icon while the mobile drawer is closed. */
+.hamburger-menu-icon{display:none}.hamburger-close-icon{display:block}
+@media(max-width:700px){.hamburger-menu-icon{display:block}.hamburger-close-icon{display:none}.hamburger.mobile-nav-open .hamburger-menu-icon{display:none}.hamburger.mobile-nav-open .hamburger-close-icon{display:block}}
